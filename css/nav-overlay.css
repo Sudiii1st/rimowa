@@ -1,0 +1,58 @@
+/* ─────────────────────────────────────────
+   NAV-OVERLAY.CSS — transparent nav over the hero
+   Sits absolutely positioned on top of the hero image.
+   Reuses .nav__top / .nav__bottom / .nav__locale etc. for
+   layout (spacing, flex structure) from nav.css, but is a
+   completely separate element from .nav — editing this file
+   cannot affect the sticky nav that takes over after the hero.
+───────────────────────────────────────── */
+
+.hero-wrap {
+  position: relative;
+}
+
+.nav-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+}
+
+/* both rows: transparent background, no bottom borders
+   (the white nav's borders don't make sense over an image) */
+.nav-overlay .nav__top,
+.nav-overlay .nav__bottom {
+  border-bottom: none;
+}
+
+/* ── White text/icons over the hero image ── */
+.nav-overlay .nav__locale,
+.nav-overlay .nav__locale a {
+  color: var(--white);
+}
+.nav-overlay .nav__locale a:hover { color: var(--white); opacity: 0.7; }
+
+.nav-overlay .nav__logo { color: var(--white); }
+
+.nav-overlay .nav__icons a,
+.nav-overlay .nav__icons button {
+  color: var(--white);
+}
+
+.nav-overlay .nav__search-input {
+  color: var(--white);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+}
+.nav-overlay .nav__search-input::placeholder { color: rgba(255, 255, 255, 0.7); }
+
+.nav-overlay .nav__icons svg {
+  stroke: var(--white);
+}
+
+.nav-overlay .nav__bottom a {
+  color: var(--white);
+}
+.nav-overlay .nav__bottom a:hover {
+  border-bottom-color: var(--white);
+}

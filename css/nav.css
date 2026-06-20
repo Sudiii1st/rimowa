@@ -1,0 +1,142 @@
+/* ─────────────────────────────────────────
+   NAV.CSS — promo banner + two-row header
+───────────────────────────────────────── */
+
+/* ── Promo banner ── */
+.promo-banner {
+  background: var(--black);
+  color: var(--white);
+  text-align: center;
+  padding: 10px var(--spacing-l);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  position: relative;
+}
+
+.promo-banner a {
+  text-decoration: underline;
+}
+
+.promo-banner__close {
+  position: absolute;
+  right: var(--spacing-s);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--white);
+  font-size: 16px;
+  line-height: 1;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+.promo-banner__close:hover { opacity: 1; }
+
+/* hide banner when checkbox is checked */
+#close-promo:checked ~ .promo-banner { display: none; }
+#close-promo { display: none; }
+
+/* ── Nav wrapper ── */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--white);
+  border-bottom: 1px solid var(--gray-mid);
+}
+
+/* ── Row 1: locale / logo / icons ── */
+.nav__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--spacing-l);
+  height: 48px;
+  border-bottom: 1px solid var(--gray-mid);
+  position: relative;
+}
+
+.nav__locale {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--gray-text);
+}
+
+.nav__locale a:hover { color: var(--black); }
+
+.nav__logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+
+.nav__icons {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-m);
+}
+
+.nav__icons a,
+.nav__icons button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--black);
+  transition: opacity 0.2s;
+}
+.nav__icons a:hover,
+.nav__icons button:hover { opacity: 0.6; }
+
+.nav__search-input {
+  border: none;
+  border-bottom: 1px solid var(--gray-mid);
+  outline: none;
+  font-family: var(--font);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  padding: 2px 4px;
+  width: 140px;
+  color: var(--black);
+}
+.nav__search-input::placeholder { color: var(--gray-text); }
+
+.nav__icons svg {
+  width: 17px;
+  height: 17px;
+  stroke: var(--black);
+  fill: none;
+  stroke-width: 1.5;
+}
+
+/* ── Row 2: main nav links ── */
+.nav__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--spacing-l);
+  height: 44px;
+  gap: 36px;
+}
+
+.nav__bottom a {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+  white-space: nowrap;
+}
+.nav__bottom a:hover {
+  border-bottom-color: var(--black);
+}
+.label-iconic {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.label-iconic span:first-child { color: var(--orange); }
+.label-iconic span:last-child  { color: var(--black); }
