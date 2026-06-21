@@ -16,71 +16,10 @@
   <link rel="stylesheet" href="css/stories.css">
   <link rel="stylesheet" href="css/footer.css">
   <link rel="stylesheet" href="css/megamenu.css">
-  <link rel="stylesheet" href="css/nav-overlay.css">
+  <link rel="stylesheet" href="css/nav-scroll-theme.css">
 </head>
 <body>
 
-  <!-- ══════════════════════════════════════
-    PROMO BANNER
-  ══════════════════════════════════════ -->
-  <input type="checkbox" id="close-promo">
-  <div class="promo-banner">
-    Complimentary shipping on orders over €200 —
-    <a href="#">Shop now</a>
-    <label class="promo-banner__close" for="close-promo">✕</label>
-  </div>
-
-
-  <div class="hero-wrap">
-
-  <!-- ══════════════════════════════════════
-       NAV OVERLAY (transparent, sits on top of hero;
-       takes over visually until the sticky nav below
-       the hero kicks in — see nav-overlay.css)
-  ══════════════════════════════════════ -->
-  <nav class="nav-overlay">
-    <div class="nav__top">
-      <div class="nav__locale">
-        <a href="#">International</a> | <a href="#">English</a>
-      </div>
-      <a href="#" class="nav__logo">RIMOWA</a>
-      <div class="nav__icons">
-        <input class="nav__search-input" type="text" placeholder="Search">
-        <a href="#" aria-label="Account">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
-        </a>
-        <a href="#" aria-label="Wishlist">
-          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-        </a>
-      </div>
-    </div>
-    <div class="nav__bottom">
-      <a href="#">New</a>
-      <a href="#">Luggage</a>
-      <a href="#">Bags</a>
-      <a href="#">Accessories</a>
-      <a href="#">Specialties</a>
-      <a href="#">Customise</a>
-      <a href="#">Services</a>
-      <a href="#">Discover</a>
-    </div>
-  </nav>
-
-
-
-  <!-- ══════════════════════════════════════
-       HERO
-  ══════════════════════════════════════ -->
-  <section class="hero">
-    <img class="hero__img"
-      src="images/hero/hero_banner.jpg"
-      alt="Your Perfect Long Haul Companion Awaits">
-    <div class="hero__content">
-      <h1 class="hero__title">Your Perfect Long Haul<br>Companion Awaits</h1>
-      <a href="#" class="btn-outline-white">Explore</a>
-    </div>
-  </section>
-  </div>
 
 
   <!-- ══════════════════════════════════════
@@ -383,7 +322,24 @@
 
   </nav>
 
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section class="hero">
+    <img class="hero__img"
+      src="images/hero/hero_banner.jpg"
+      alt="Your Perfect Long Haul Companion Awaits">
+    <div class="hero__content">
+      <h1 class="hero__title">Your Perfect Long Haul<br>Companion Awaits</h1>
+      <a href="#" class="btn-outline-white">Explore</a>
+    </div>
+  </section>
 
+  <!-- Marker: precise scroll-position anchor for the nav's
+      transparent-to-solid transition (see nav-scroll-theme.css).
+      Not visible -- 1px tall, no content. -->
+  <div class="hero-end-marker"></div>
+  </div>
 
 
   <!-- ══════════════════════════════════════

@@ -81,8 +81,8 @@ button {
 .btn-outline-white {
   display: inline-block;
   border: 1px solid var(--white);
-  color: var(--white);
-  background: transparent;
+  color: var(--black);  
+  background: white;
   font-size: 11px;
   letter-spacing: 0.15em;
   text-transform: uppercase;

@@ -11,7 +11,7 @@
 .nav-item__dropdown {
   display: none;
   position: absolute;
-  top:  calc(100% - 10px);/* pull up to overlap nav border */
+  top:  calc(100% - 20px);/* pull up to overlap nav border */
   left: 0;
   width: 100%;
   background: var(--white);
