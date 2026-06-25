@@ -1,13 +1,10 @@
-/* ─────────────────────────────────────────
-   MEGAMENU.CSS — pure CSS hover dropdowns
-───────────────────────────────────────── */
 
-/* ── Each nav link is wrapped in .nav-item ── */
+
 .nav-item {
-  position: static; /* dropdown is full-width relative to nav */
+  position: static; 
+  min-width: 0;
 }
 
-/* ── The dropdown panel ── */
 .nav-item__dropdown {
   display: none;
   position: absolute;
@@ -21,17 +18,16 @@
   padding: 40px var(--spacing-l);
 }
 
-/* show on hover of the parent nav-item */
 .nav-item:hover .nav-item__dropdown {
-  display: flex;
+  display: grid;
   gap: 60px;
+  grid-template-columns: auto auto ;
 }
 
-/* ── Left: 3 text columns ── */
 .dropdown__cols {
   display: flex;
   gap: 48px;
-  flex-shrink: 0;
+  justify-self: end;
 }
 
 .dropdown__col-title {
@@ -57,13 +53,13 @@
 }
 .dropdown__col ul a:hover { opacity: 0.5; }
 
-/* ── Right: image cards ── */
+/* image cards */
 .dropdown__cards {
   display: grid;
   grid-template-columns: repeat(3, 120px);
   grid-template-rows: auto auto;
   gap: 12px;
-  margin-left: auto;
+  justify-self: start;
 }
 
 .dropdown__card {
@@ -91,9 +87,16 @@
   color: var(--gray-text);
   letter-spacing: 0.02em;
   margin-top: 2px;
+  text-wrap: wrap;
 }
 
-/* ── nav__bottom must be position relative so dropdown can absolute out of it ── */
 .nav__bottom {
   position: relative;
+}
+
+
+@media (max-width: 768px) {
+  .nav-item__dropdown {
+    display: none !important;
+  }
 }

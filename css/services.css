@@ -1,6 +1,4 @@
-/* ─────────────────────────────────────────
-   SERVICES.CSS — 4-tile services strip
-───────────────────────────────────────── */
+
 
 .services {
   background: var(--gray-light);
@@ -56,3 +54,21 @@
   transition: opacity 0.2s;
 }
 .service-tile__link:hover { opacity: 0.5; }
+
+
+@media (max-width: 768px) {
+  .services {
+    padding: var(--spacing-l) var(--spacing-s);
+  }
+
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-m);
+  }
+}
+
+@media (max-width: 480px) {
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+}

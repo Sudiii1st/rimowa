@@ -22,29 +22,60 @@
 
 
 
-  <!-- ══════════════════════════════════════
-      NAV
-  ══════════════════════════════════════ -->
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+
   <nav class="nav">
+
+    <!-- Mobile drawer overlay -->
+    <div class="nav__drawer">
+      <nav class="nav__drawer-links">
+        <a href="#">New</a>
+        <a href="#">Luggage</a>
+        <a href="#">Bags</a>
+        <a href="#">Accessories</a>
+        <a href="#">Specialties</a>
+        <a href="#">Customise</a>
+        <a href="#">Services</a>
+        <a href="#">Discover</a>
+      </nav>
+    </div>
 
     <!-- Row 1: locale / logo / icons -->
     <div class="nav__top">
-      <div class="nav__locale">
-        <a href="#">International</a> | <a href="#">English</a>
+
+      <!-- Mobile left: hamburger + search -->
+      <div class="nav__mobile-left">
+        <label for="nav-toggle" class="nav__hamburger" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <a href="#" aria-label="Search" class="nav__mobile-search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+        </a>
       </div>
 
-      <a href="#" class="nav__logo">RIMOWA</a>
 
       <div class="nav__icons">
-        <input class="nav__search-input" type="text" placeholder="Search">
+        <div class="nav__locale nav__locale--desktop">
+          <a href="#">International</a> | <a href="#">English</a>
+        </div>
+
+        <a href="#" class="nav__logo" id="rimowa">RIMOWA</a>
+
+        <div class="right_nav">
+        <input class="nav__search-input nav__search-input--desktop" type="text" placeholder="Search">
         <!-- Account -->
-        <a href="#" aria-label="Account">
+        <a href="#" aria-label="Account" class="account">
           <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
         </a>
-        <!-- Wishlist -->
-        <a href="#" aria-label="Wishlist">
+        <!-- Wishlist — desktop only -->
+        <a href="#" aria-label="Wishlist" class="nav__wishlist--desktop">
           <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
         </a>
+
+        </div>
+
       </div>
     </div>
 
@@ -322,9 +353,7 @@
 
   </nav>
 
-  <!-- ══════════════════════════════════════
-       HERO
-  ══════════════════════════════════════ -->
+
   <section class="hero">
     <img class="hero__img"
       src="images/hero/hero_banner.jpg"
@@ -335,16 +364,12 @@
     </div>
   </section>
 
-  <!-- Marker: precise scroll-position anchor for the nav's
-      transparent-to-solid transition (see nav-scroll-theme.css).
-      Not visible -- 1px tall, no content. -->
+  <!-- Not visible -- 1px tall, no content. -->
   <div class="hero-end-marker"></div>
   </div>
 
 
-  <!-- ══════════════════════════════════════
-      ICONIC PRODUCTS
-  ══════════════════════════════════════ -->
+
   <section class="products">
 
     <div class="products__header">
@@ -367,8 +392,8 @@
         </div>
         <p class="product-tile__name">Essential Trunk</p>
         <div class="product-tile__swatches">
-          <label class="swatch" for="trunk-black"><img src="images/swatches/black_matte.png" alt="black"></label>
-          <label class="swatch" for="trunk-green"><img src="images/swatches/green_gloss.png" alt="green"></label>
+          <label class="swatch black" for="trunk-black"></label>
+          <label class="swatch green" for="trunk-green"></label>
         </div>
       </div>
 
@@ -387,9 +412,9 @@
         </div>
         <p class="product-tile__name">Original Check-In M</p>
         <div class="product-tile__swatches">
-          <label class="swatch" for="checkinm1-silver"><img src="images/swatches/silver.png" alt="silver"></label>
-          <label class="swatch" for="checkinm1-black"><img src="images/swatches/black.png" alt="black"></label>
-          <label class="swatch" for="checkinm1-titanium"><img src="images/swatches/titanium2.jpg" alt="titanium"></label>
+          <label class="swatch silver" for="checkinm1-silver"></label>
+          <label class="swatch black" for="checkinm1-black"></label>
+          <label class="swatch titanium" for="checkinm1-titanium"></label>
         </div>
       </div>
 
@@ -408,9 +433,9 @@
         </div>
         <p class="product-tile__name">Essential Check-In L</p>
         <div class="product-tile__swatches">
-          <label class="swatch" for="checkinl-green"><img src="images/swatches/green_gloss.png" alt="green"></label>
-          <label class="swatch" for="checkinl-slate"><img src="images/swatches/slate_grey.jpg" alt="slate"></label>
-          <label class="swatch" for="checkinl-white"><img src="images/swatches/white_gloss.png" alt="white"></label>
+          <label class="swatch green" for="checkinl-green"></label>
+          <label class="swatch slate-grey" for="checkinl-slate"></label>
+          <label class="swatch white" for="checkinl-white"></label>
         </div>
       </div>
 
@@ -426,8 +451,8 @@
         </div>
         <p class="product-tile__name">Original Trunk XL</p>
         <div class="product-tile__swatches">
-          <label class="swatch" for="trunkxl-silver"><img src="images/swatches/silver.png" alt="silver"></label>
-          <label class="swatch" for="trunkxl-black"><img src="images/swatches/black.png" alt="black"></label>
+          <label class="swatch silver" for="trunkxl-silver"></label>
+          <label class="swatch black" for="trunkxl-black"></label>
         </div>
       </div>
 
@@ -446,9 +471,9 @@
         </div>
         <p class="product-tile__name">Essential Check-In M</p>
         <div class="product-tile__swatches">
-          <label class="swatch" for="checkinm2-orange"><img src="images/swatches/orange.jpg" alt="orange"></label>
-          <label class="swatch" for="checkinm2-green"><img src="images/swatches/green_gloss.png" alt="green"></label>
-          <label class="swatch" for="checkinm2-slate"><img src="images/swatches/slate_grey.jpg" alt="slate"></label>
+          <label class="swatch orange" for="checkinm2-orange"></label>
+          <label class="swatch green" for="checkinm2-green"></label>
+          <label class="swatch slate-grey" for="checkinm2-slate"></label>
         </div>
       </div>
 
@@ -467,9 +492,9 @@
         </div>
         <p class="product-tile__name">Essential Trunk Plus</p>
         <div class="product-tile__swatches">
-          <label class="swatch" for="trunkplus-purple"><img src="images/swatches/magenta_purple.jpg" alt="purple"></label>
-          <label class="swatch" for="trunkplus-orange"><img src="images/swatches/orange_gloss.jpg" alt="orange"></label>
-          <label class="swatch" for="trunkplus-green"><img src="images/swatches/green_gloss.png" alt="green"></label>
+          <label class="swatch purple" for="trunkplus-purple"></label>
+          <label class="swatch orange" for="trunkplus-orange"></label>
+          <label class="swatch green" for="trunkplus-green"></label>
         </div>
       </div>
 
@@ -488,9 +513,9 @@
         </div>
         <p class="product-tile__name">Classic Trunk</p>
         <div class="product-tile__swatches">
-          <label class="swatch" for="classictrunk-silver"><img src="images/swatches/silver.png" alt="silver"></label>
-          <label class="swatch" for="classictrunk-titanium"><img src="images/swatches/titanium2.jpg" alt="titanium"></label>
-          <label class="swatch" for="classictrunk-black"><img src="images/swatches/classic_black.jpg" alt="black"></label>
+          <label class="swatch silver" for="classictrunk-silver"></label>
+          <label class="swatch titanium" for="classictrunk-titanium"></label>
+          <label class="swatch black" for="classictrunk-black"></label>
         </div>
       </div>
 
@@ -509,9 +534,9 @@
         </div>
         <p class="product-tile__name">Essential Check-In M</p>
         <div class="product-tile__swatches">
-          <label class="swatch" for="checkinm3-slate"><img src="images/swatches/slate_grey.jpg" alt="slate"></label>
-          <label class="swatch" for="checkinm3-orange"><img src="images/swatches/orange.jpg" alt="orange"></label>
-          <label class="swatch" for="checkinm3-green"><img src="images/swatches/green_gloss.png" alt="green"></label>
+          <label class="swatch slate-grey" for="checkinm3-slate"></label>
+          <label class="swatch orange" for="checkinm3-orange"></label>
+          <label class="swatch green" for="checkinm3-green"></label>
         </div>
       </div>
 
@@ -553,9 +578,7 @@
   </section>
 
 
-  <!-- ══════════════════════════════════════
-       CATEGORIES
-  ══════════════════════════════════════ -->
+
   <section class="categories">
 
     <div class="categories__header">
@@ -593,9 +616,7 @@
   </section>
 
 
-  <!-- ══════════════════════════════════════
-       SERVICES
-  ══════════════════════════════════════ -->
+
   <section class="services">
     <div class="services__grid">
 
@@ -657,9 +678,7 @@
   </section>
 
 
-  <!-- ══════════════════════════════════════
-       STORE LOCATOR
-  ══════════════════════════════════════ -->
+
   <section class="store">
     <img class="store__img"
       src="https://www.rimowa.com/on/demandware.static/-/Library-Sites-RimowaSharedLibrary/default/dw7ee9af32/images/stores/default/ratio3x1/HP_STORE_LOCATOR.jpg"
@@ -672,9 +691,7 @@
   </section>
 
 
-  <!-- ══════════════════════════════════════
-       NEWSLETTER
-  ══════════════════════════════════════ -->
+
   <section class="newsletter">
     <div class="newsletter__inner">
       <div class="newsletter__header">
@@ -689,9 +706,7 @@
   </section>
 
 
-  <!-- ══════════════════════════════════════
-       STORIES
-  ══════════════════════════════════════ -->
+  
   <section class="stories">
 
     <!-- Left: header + arrows -->
@@ -752,12 +767,9 @@
   </section>
 
 
-  <!-- ══════════════════════════════════════
-       FOOTER
-  ══════════════════════════════════════ -->
+
   <footer>
 
-    <!-- Dark CTA strip -->
     <div class="footer-cta">
       <div class="footer-cta__inner">
         <div>
@@ -777,7 +789,7 @@
       </div>
     </div>
 
-    <!-- Link columns -->
+
     <div class="footer-links">
       <div class="footer-col">
         <p class="footer-col__title">About RIMOWA</p>
@@ -817,7 +829,47 @@
       </div>
     </div>
 
-    <!-- Bottom bar -->
+
+    <div class="footer-links-mobile">
+      <details class="footer-col">
+        <summary class="footer-col__title">About RIMOWA</summary>
+        <ul>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">All products</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">News</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </details>
+      <details class="footer-col">
+        <summary class="footer-col__title">Support</summary>
+        <ul>
+          <li><a href="#">Client Service</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Create an Account</a></li>
+        </ul>
+      </details>
+      <details class="footer-col">
+        <summary class="footer-col__title">Services</summary>
+        <ul>
+          <li><a href="#">Store Locator</a></li>
+          <li><a href="#">How to set my lock</a></li>
+          <li><a href="#">Register my RIMOWA</a></li>
+        </ul>
+      </details>
+      <details class="footer-col">
+        <summary class="footer-col__title">Legal</summary>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Cookie Settings</a></li>
+          <li><a href="#">Accessibility</a></li>
+        </ul>
+      </details>
+    </div>
+
+    
     <div class="footer-bottom">
       <p class="footer-bottom__legal">© 2025 RIMOWA GmbH. All rights reserved.</p>
       <div class="footer-bottom__social">

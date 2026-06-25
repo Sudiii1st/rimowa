@@ -1,6 +1,4 @@
-/* ─────────────────────────────────────────
-   PRODUCTS.CSS — iconic products carousel
-───────────────────────────────────────── */
+
 
 .products {
   background: var(--white);
@@ -22,18 +20,13 @@
 }
 .products__track::-webkit-scrollbar { display: none; }
 
-/* ── Single product tile ──
-     Sized smaller/more modest per the real page screenshot —
-     tiles are roughly square and noticeably less dominant
-     than a full-bleed viewport-height carousel. */
+/* Single product tile  */
 .product-tile {
   flex: 0 0 500px;
   cursor: pointer;
 }
 
-/* image box — 1:1 ratio matching real site, soft studio-style
-   gradient background instead of flat gray (replicates RIMOWA's
-   product-tile-bg.jpg vignette without an extra image asset) */
+
 .product-tile__imgs {
   position: relative;
   width: 100%;
@@ -53,12 +46,7 @@
   transition: opacity 0.3s;
 }
 
-/* ── Color-swap + per-color hover (no JS) ──
-   Each tile has one radio per color, and two <img> per color
-   (data-state="default" / "hover"). The radio's :checked state
-   picks which color's image-pair is shown; :hover on the tile
-   picks default vs hover within that pair. Rules generated
-   programmatically — see /home/claude/css_gen/generate.py. */
+
 .product-tile input[type="radio"] { display: none; }
 .product-tile label.swatch { cursor: pointer; display: block; }
 
@@ -237,4 +225,20 @@
 }
 .purple {
   background: purple;
+}
+
+.slate-grey {
+  background: #404F68;
+}
+
+@media (max-width: 768px) {
+  .products__track {
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .product-tile {
+    flex: 0 0 85vw;
+    scroll-snap-align: start;
+  }
 }

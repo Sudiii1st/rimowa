@@ -1,6 +1,4 @@
-/* ─────────────────────────────────────────
-   FOOTER.CSS — footer with dark CTA strip
-───────────────────────────────────────── */
+
 
 footer {
   border-top: 1px solid var(--gray-mid);
@@ -8,7 +6,7 @@ footer {
   color: var(--white);
 }
 
-/* ── Dark CTA strip ── */
+
 .footer-cta {
   background: var(--black);
   color: var(--white);
@@ -65,7 +63,12 @@ footer {
   stroke-width: 1.5;
 }
 
-/* ── Links grid ── */
+
+
+.footer-links-mobile{
+  display: none;
+}
+
 .footer-links {
   padding: var(--spacing-xxl) var(--spacing-l);
   max-width: var(--max-width);
@@ -98,7 +101,6 @@ footer {
 }
 .footer-col ul a:hover { color: var(--gray-dark); }
 
-/* ── Bottom bar ── */
 .footer-bottom {
   padding: var(--spacing-m) var(--spacing-l);
   max-width: var(--max-width);
@@ -133,3 +135,71 @@ footer {
   transition: stroke 0.2s;
 }
 .footer-bottom__social a:hover svg { stroke: var(--gray-mid); }
+
+@media (max-width: 768px) {
+
+  /* CTA strip stacks */
+  .footer-cta__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-m);
+  }
+
+  .footer-cta__links {
+    flex-direction: column;
+    gap: var(--spacing-m);
+  }
+
+
+.footer-links{
+  display: none;
+}
+
+
+  .footer-links-mobile {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: var(--spacing-l) var(--spacing-s);
+    gap: 0;
+    border-bottom: none;
+  }
+
+  .footer-col {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .footer-col__title {
+    list-style: none;
+    cursor: pointer;
+    padding: var(--spacing-m) 0;
+    margin-bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-col summary::-webkit-details-marker { display: none; }
+  .footer-col summary::marker { display: none; }
+
+  .footer-col__title::after {
+    content: '+';
+    font-size: 18px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.5);
+  }
+
+  details[open] .footer-col__title::after {
+    content: '−';
+  }
+
+  .footer-col ul {
+    padding-bottom: var(--spacing-m);
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: var(--spacing-m);
+    text-align: center;
+  }
+
+}

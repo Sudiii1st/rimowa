@@ -1,6 +1,4 @@
-/* ─────────────────────────────────────────
-   CATEGORIES.CSS — 2x2 categories grid
-───────────────────────────────────────── */
+
 
 .categories {
   padding: var(--spacing-xxl) var(--spacing-l);
@@ -11,7 +9,7 @@
   margin-bottom: var(--spacing-xl);
 }
 
-/* ── 2x2 grid ── */
+/*  2x2 grid  */
 .categories__grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -46,4 +44,21 @@
   margin-top: 14px;
   border-bottom: 1px solid var(--black);
   padding-bottom: 2px;
+}
+
+
+@media (max-width: 768px) {
+  .categories {
+    padding: var(--spacing-l) var(--spacing-s);
+  }
+
+  .categories__header .headline {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .categories__grid {
+    grid-template-columns: 1fr;
+  }
 }
